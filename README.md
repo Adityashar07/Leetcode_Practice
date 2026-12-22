@@ -21,6 +21,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Adityashar07/Leetcode_Practice/tree/master/0002-add-two-numbers) |
+| [0009-palindrome-number](https://github.com/Adityashar07/Leetcode_Practice/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Adityashar07/Leetcode_Practice/tree/main/0013-roman-to-integer/) | Easy |
 | [0067-add-binary](https://github.com/Adityashar07/Leetcode_Practice/tree/master/0067-add-binary) |
 | [0189-rotate-array](https://github.com/Adityashar07/Leetcode_Practice/tree/master/0189-rotate-array) |
